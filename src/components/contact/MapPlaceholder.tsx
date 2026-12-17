@@ -1,10 +1,8 @@
 import { motion } from "motion/react";
 import { MapPin } from "lucide-react";
+import { MAPS_EMBED_URL, MAPS_URL } from "@/data/contact";
 
 export default function MapPlaceholder() {
-  // Embed URL for NK Veli Vrh stadium location
-  const embedUrl = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2827.9!2d13.85!3d44.87!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x477cd3c0d1e0c0c1%3A0x1!2sVeli%20Vrh%201%2C%2052100%2C%20Pula!5e0!3m2!1shr!2shr!4v1234567890";
-
   return (
     <section className="py-16 md:py-24 bg-white">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -34,7 +32,7 @@ export default function MapPlaceholder() {
           className="relative rounded-2xl overflow-hidden shadow-xl aspect-video md:aspect-[21/9]"
         >
           <iframe
-            src={embedUrl}
+            src={MAPS_EMBED_URL}
             width="100%"
             height="100%"
             style={{ border: 0 }}
@@ -55,7 +53,7 @@ export default function MapPlaceholder() {
           className="mt-6 text-center"
         >
           <a
-            href="https://maps.google.com/?q=Veli+Vrh+1,+52100+Pula,+Hrvatska"
+            href={MAPS_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-orange-500 hover:text-orange-600 font-semibold transition-colors"

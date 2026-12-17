@@ -1,16 +1,14 @@
 import { motion } from "motion/react";
 import { MapPin, Mail } from "lucide-react";
 import SectionHeader from "@/components/ui/SectionHeader";
-import { contactInfo } from "@/data/contact";
+import { contactInfo, MAPS_URL } from "@/data/contact";
 
 const contactItems = [
   {
     icon: MapPin,
     label: "Adresa",
     value: `${contactInfo.address.street}, ${contactInfo.address.postalCode} ${contactInfo.address.city}`,
-    href: `https://maps.google.com/?q=${encodeURIComponent(
-      `${contactInfo.address.street}, ${contactInfo.address.city}`,
-    )}`,
+    href: MAPS_URL,
   },
   {
     icon: Mail,
