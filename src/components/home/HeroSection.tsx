@@ -17,16 +17,6 @@ export default function HeroSection() {
       {/* Content */}
       <div className="relative z-10 flex flex-col items-center justify-center text-center flex-1 pt-32 pb-16 px-6">
 
-        <motion.span
-          className="block mb-3 text-orange-400 uppercase tracking-[5px] text-[10px] font-bold"
-          style={{ fontFamily: "var(--font-display)" }}
-          initial={{ opacity: 0, y: -10 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.4 }}
-        >
-          — Pula · Istra —
-        </motion.span>
-
         <motion.div
           className="flex flex-col items-center mb-6"
           initial={{ opacity: 0, y: 10 }}
@@ -48,7 +38,7 @@ export default function HeroSection() {
           animate={{ opacity: 1 }}
           transition={{ duration: 0.5, delay: 0.25 }}
         >
-          Tradicija, zajednica i strast prema nogometu iz srca Istre.
+          Tradicija, zajednica i strast prema nogometu.
         </motion.p>
 
         <motion.div
