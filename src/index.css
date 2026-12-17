@@ -50,12 +50,18 @@
 }
 
 @layer base {
+  /* Bez "rubber-band" povlačenja na kraju stranice; ako ga preglednik ipak napravi,
+     pozadina je iste boje kao footer pa nema bijele praznine. */
   html {
     scroll-behavior: smooth;
+    overscroll-behavior: none;
+    background-color: var(--color-gray-950);
   }
 
   body {
     @apply font-sans antialiased;
+    overscroll-behavior: none;
+    overflow-x: clip;
   }
 
   :focus-visible {

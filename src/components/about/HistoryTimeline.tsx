@@ -55,7 +55,7 @@ export default function HistoryTimeline() {
           <div
             ref={trackRef}
             onScroll={updateArrows}
-            className="flex gap-4 overflow-x-auto snap-x snap-mandatory scroll-px-4 sm:scroll-px-0 pb-4 -mx-4 px-4 sm:mx-0 sm:px-0 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+            className="flex gap-4 overflow-x-auto overscroll-x-contain snap-x snap-mandatory scroll-px-4 sm:scroll-px-0 pb-4 -mx-4 px-4 sm:mx-0 sm:px-0 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
           >
             {timelineEvents.map((event, index) => (
               <TimelineItem key={event.id} event={event} index={index} />
