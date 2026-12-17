@@ -2,6 +2,8 @@ import { useState } from 'react'
 import { motion, AnimatePresence } from 'motion/react'
 import type { GalleryItem as GalleryItemType } from '@/types'
 import { Calendar, X, Play } from 'lucide-react'
+import MediaThumb from './MediaThumb'
+import { cleanUrl } from '@/lib/media'
 
 interface GalleryItemProps {
   item: GalleryItemType
@@ -24,7 +26,7 @@ export default function GalleryItem({ item, index }: GalleryItemProps) {
         className="group relative aspect-square bg-gray-100 rounded-xl overflow-hidden cursor-pointer"
       >
         {/* Image */}
-        <img
+        <MediaThumb
           src={item.src}
           alt={item.caption}
           className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
@@ -95,7 +97,7 @@ export default function GalleryItem({ item, index }: GalleryItemProps) {
               className="relative max-w-5xl w-full"
             >
               <img
-                src={item.src}
+                src={cleanUrl(item.src)}
                 alt={item.caption}
                 className="w-full h-auto max-h-[80vh] object-contain rounded-lg"
               />

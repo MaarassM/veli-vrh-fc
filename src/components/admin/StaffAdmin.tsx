@@ -2,7 +2,8 @@ import { useEffect, useState } from 'react'
 import { Loader2, Trash2, Plus, Pencil, X } from 'lucide-react'
 import { supabase } from '@/lib/supabase'
 import type { StaffRow } from '@/hooks/useStaff'
-import { Field, inputClass, primaryButtonClass, iconButtonClass, MEDIA_URL_PREFIX, errorText } from './fields'
+import { Field, inputClass, primaryButtonClass, iconButtonClass, errorText } from './fields'
+import { mediaPath } from '@/lib/media'
 
 const emptyForm = { first_name: '', last_name: '', role: '', since: '' }
 
@@ -81,8 +82,9 @@ export default function StaffAdmin() {
     const { error: deleteError } = await supabase.from('staff').delete().eq('id', member.id)
     if (deleteError) setError(`Brisanje nije uspjelo: ${deleteError.message}`)
     else {
-      if (member.image_url?.startsWith(MEDIA_URL_PREFIX)) {
-        await supabase.storage.from('media').remove([member.image_url.slice(MEDIA_URL_PREFIX.length)])
+      const imagePath = member.image_url ? mediaPath(member.image_url) : null
+      if (imagePath) {
+        await supabase.storage.from('media').remove([imagePath])
       }
       if (editing?.id === member.id) resetForm()
       await load()

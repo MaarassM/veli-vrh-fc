@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react'
 import { Loader2, Trash2, Upload, FolderPlus } from 'lucide-react'
 import { supabase } from '@/lib/supabase'
+import { FULL_SIZE, MEDIA_URL_PREFIX, THUMB_SIZE, mediaPath, resizeImage, thumbPath } from '@/lib/media'
+import MediaThumb from '@/components/gallery/MediaThumb'
 
 interface AlbumRow {
   id: string
@@ -17,7 +19,35 @@ interface ItemRow {
   date: string | null
 }
 
-const MEDIA_URL_PREFIX = `${import.meta.env.VITE_SUPABASE_URL}/storage/v1/object/public/media/`
+/** Datoteke u storageu koje pripadaju fotografiji: sama slika i njezina sličica. */
+function storagePaths(src: string): string[] {
+  const path = mediaPath(src)
+  return path ? [path, thumbPath(path)] : []
+}
+
+/** Smanji i spremi fotografiju + sličicu; ako preglednik ne zna dekodirati format (npr. HEIC), spremi original. */
+async function uploadPhoto(file: File, albumId: string): Promise<string> {
+  const base = `gallery/${albumId}/${Date.now()}-${file.name.replace(/\.[^.]+$/, '').replace(/[^a-zA-Z0-9-]/g, '_')}`
+  let full: Blob
+  let thumb: Blob | null = null
+  try {
+    full = await resizeImage(file, FULL_SIZE, 0.82)
+    thumb = await resizeImage(file, THUMB_SIZE, 0.75)
+  } catch {
+    full = file
+  }
+  const ext = thumb ? (full.type === 'image/webp' ? 'webp' : 'jpg') : (file.name.split('.').pop() ?? 'jpg')
+  const path = `${base}.${ext}`
+  const { error } = await supabase.storage.from('media').upload(path, full, { contentType: full.type || undefined })
+  if (error) throw new Error(error.message)
+  if (thumb) {
+    const { error: thumbError } = await supabase.storage
+      .from('media')
+      .upload(thumbPath(path), thumb, { contentType: thumb.type, upsert: true })
+    if (thumbError) throw new Error(thumbError.message)
+  }
+  return MEDIA_URL_PREFIX + path
+}
 
 export default function GalleryAdmin() {
   const [albums, setAlbums] = useState<AlbumRow[]>([])
@@ -91,13 +121,11 @@ export default function GalleryAdmin() {
     for (const file of Array.from(files)) {
       setProgress(`Učitavam ${done + 1}/${files.length}…`)
       try {
-        const path = `gallery/${albumId}/${Date.now()}-${file.name.replace(/[^a-zA-Z0-9.-]/g, '_')}`
-        const { error: uploadError } = await supabase.storage.from('media').upload(path, file)
-        if (uploadError) throw new Error(uploadError.message)
+        const src = await uploadPhoto(file, albumId)
         const { error: insertError } = await supabase.from('gallery_items').insert({
           album_id: albumId,
           type: 'image',
-          src: MEDIA_URL_PREFIX + path,
+          src,
           date: today,
         })
         if (insertError) throw new Error(insertError.message)
@@ -124,9 +152,7 @@ export default function GalleryAdmin() {
     setError(null)
     try {
       // Prvo storage datoteke, pa retci, pa album
-      const paths = items
-        .filter(i => i.src.startsWith(MEDIA_URL_PREFIX))
-        .map(i => i.src.slice(MEDIA_URL_PREFIX.length))
+      const paths = items.flatMap(i => storagePaths(i.src))
       if (paths.length > 0) await supabase.storage.from('media').remove(paths)
       const { error: itemsError } = await supabase.from('gallery_items').delete().eq('album_id', albumId)
       if (itemsError) throw new Error(itemsError.message)
@@ -149,9 +175,8 @@ export default function GalleryAdmin() {
     const { error: deleteError } = await supabase.from('gallery_items').delete().eq('id', item.id)
     if (deleteError) setError(`Brisanje nije uspjelo: ${deleteError.message}`)
     else {
-      if (item.src.startsWith(MEDIA_URL_PREFIX)) {
-        await supabase.storage.from('media').remove([item.src.slice(MEDIA_URL_PREFIX.length)])
-      }
+      const paths = storagePaths(item.src)
+      if (paths.length > 0) await supabase.storage.from('media').remove(paths)
       await loadItems(albumId)
     }
     setBusy(false)
@@ -255,7 +280,7 @@ export default function GalleryAdmin() {
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
           {items.map(item => (
             <div key={item.id} className="group relative rounded-xl overflow-hidden bg-gray-100 aspect-square">
-              <img src={item.src} alt={item.caption ?? ''} className="h-full w-full object-cover" loading="lazy" />
+              <MediaThumb src={item.src} alt={item.caption ?? ''} className="h-full w-full object-cover" loading="lazy" />
               <button
                 onClick={() => removeItem(item)}
                 disabled={busy}

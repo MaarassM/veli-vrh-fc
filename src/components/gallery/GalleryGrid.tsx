@@ -5,6 +5,7 @@ import GalleryItem from './GalleryItem'
 import SectionHeader from '@/components/ui/SectionHeader'
 import { useAlbums, useGalleryItems } from '@/hooks/useGallery'
 import type { Album } from '@/types'
+import MediaThumb from './MediaThumb'
 
 export default function GalleryGrid() {
   const [selectedAlbum, setSelectedAlbum] = useState<Album | null>(null)
@@ -103,7 +104,7 @@ export default function GalleryGrid() {
                   {/* Cover image */}
                   <div className="relative aspect-[4/3] bg-gradient-to-br from-gray-100 to-gray-200 overflow-hidden">
                     {album.coverImage ? (
-                      <img
+                      <MediaThumb
                         src={album.coverImage}
                         alt={album.title}
                         loading="lazy"

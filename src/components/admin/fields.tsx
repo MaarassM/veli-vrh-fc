@@ -19,7 +19,6 @@ export function Field({ id, label, children }: { id: string; label: string; chil
   )
 }
 
-export const MEDIA_URL_PREFIX = `${import.meta.env.VITE_SUPABASE_URL}/storage/v1/object/public/media/`
 
 export function errorText(err: unknown): string {
   return err instanceof Error ? err.message : String(err)
