@@ -5,7 +5,6 @@ export interface Stat {
 }
 
 export interface SiteContent {
-  home_intro: { text: string }
   club_values: { items: { title: string; body: string }[] }
   about_overview: { subtitle: string; paragraphs: string[]; stats: Stat[] }
   stadium: { features: Stat[]; facilities: string[] }
@@ -14,9 +13,6 @@ export interface SiteContent {
 export type ContentKey = keyof SiteContent
 
 export const defaultContent: SiteContent = {
-  home_intro: {
-    text: 'NK Veli Vrh je nogometni klub iz istoimenog pulskog naselja, osnovan s ciljem okupljanja lokalne zajednice kroz ljubav prema najljepšoj igri. Kroz desetljeća postojanja, klub je izrastao u simbol upornosti, zajedništva i istarske nogometne tradicije.',
-  },
   club_values: {
     items: [
       {

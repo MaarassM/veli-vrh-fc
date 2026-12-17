@@ -35,14 +35,6 @@ export const ROUTE_SEO: RouteSeo[] = [
     priority: '0.8',
   },
   {
-    path: '/o-klubu',
-    title: 'O klubu | NK Veli Vrh — Povijest od 1975.',
-    description:
-      'Saznajte više o NK Veli Vrh, nogometnom klubu osnovanom 1975. godine u Puli, Istra. Povijest, tradicija i zajedništvo.',
-    changefreq: 'monthly',
-    priority: '0.8',
-  },
-  {
     path: '/galerija',
     title: 'Galerija | NK Veli Vrh',
     description: 'Fotografije s utakmica, treninga i klupskih događaja NK Veli Vrh Pula.',

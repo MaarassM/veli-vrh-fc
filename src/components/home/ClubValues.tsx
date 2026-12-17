@@ -7,7 +7,7 @@ const icons = [Heart, Users, Star];
 export default function ClubValues() {
   const { items } = useSiteContent("club_values");
   return (
-    <section className="py-16 md:py-20 bg-white">
+    <section className="py-16 md:py-20 bg-gray-50">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -32,7 +32,7 @@ export default function ClubValues() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: i * 0.1 }}
-              className="group p-8 border border-gray-100 hover:border-orange-200 rounded-xl transition-all duration-200 cursor-default"
+              className="group p-6 bg-white border border-gray-100 hover:border-orange-200 rounded-xl transition-all duration-200 cursor-default"
             >
               <div className="w-12 h-12 rounded-lg bg-orange-50 flex items-center justify-center mb-5 group-hover:bg-orange-100 transition-colors duration-200">
                 <Icon className="w-6 h-6 text-orange-500" />

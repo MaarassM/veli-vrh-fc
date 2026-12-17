@@ -1,42 +1,47 @@
-import { motion } from "motion/react";
+import { useState } from "react";
+import { ChevronDown } from "lucide-react";
 import SectionHeader from "@/components/ui/SectionHeader";
 import TimelineItem from "./TimelineItem";
 import { useTimeline } from "@/hooks/useTimeline";
 
+const COLLAPSED_COUNT = 4;
+
 export default function HistoryTimeline() {
   const timelineEvents = useTimeline();
+  const [expanded, setExpanded] = useState(false);
+  const visible = expanded ? timelineEvents : timelineEvents.slice(0, COLLAPSED_COUNT);
+  const hidden = timelineEvents.length - visible.length;
+
   return (
-    <section className="py-16 md:py-24 bg-gray-50">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <section className="py-16 md:py-20 bg-white">
+      <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
         <SectionHeader
           title="Povijest kluba"
-          subtitle="Pratite ključne trenutke u razvoju NK Veli Vrh kroz godine"
+          subtitle="Ključni trenuci NK Veli Vrh kroz godine"
         />
 
-        <div className="relative mt-12 md:mt-16">
-          {/* Vertical timeline line */}
-          <div className="absolute left-[4.5rem] md:left-[5.5rem] top-0 bottom-0 w-0.5 bg-gradient-to-b from-orange-500/20 via-orange-500/50 to-orange-500/20" />
-
-          {/* Timeline events */}
-          <div className="space-y-8 md:space-y-12">
-            {timelineEvents.map((event, index) => (
-              <TimelineItem key={event.id} event={event} index={index} />
+        <div className="relative">
+          <div className="absolute left-[2.5rem] md:left-[3rem] top-0 bottom-0 w-0.5 bg-orange-500/30" />
+          <div className="space-y-4">
+            {visible.map((event, index) => (
+              <TimelineItem key={event.id} event={event} index={index % COLLAPSED_COUNT} />
             ))}
           </div>
         </div>
 
-        {/* Bottom decoration */}
-        <motion.div
-          initial={{ opacity: 0, scale: 0.8 }}
-          whileInView={{ opacity: 1, scale: 1 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6, delay: 0.4 }}
-          className="mt-12 text-center"
-        >
-          <div className="inline-block bg-orange-500 text-white font-display font-semibold px-6 py-3 rounded-full shadow-lg">
-            50+ godina tradicije
+        {timelineEvents.length > COLLAPSED_COUNT && (
+          <div className="mt-8 text-center">
+            <button
+              type="button"
+              onClick={() => setExpanded(e => !e)}
+              aria-expanded={expanded}
+              className="inline-flex items-center gap-2 font-semibold text-orange-500 hover:text-orange-600 transition-colors cursor-pointer"
+            >
+              {expanded ? "Prikaži manje" : `Prikaži cijelu povijest (još ${hidden})`}
+              <ChevronDown className={`w-4 h-4 transition-transform ${expanded ? "rotate-180" : ""}`} />
+            </button>
           </div>
-        </motion.div>
+        )}
       </div>
     </section>
   );

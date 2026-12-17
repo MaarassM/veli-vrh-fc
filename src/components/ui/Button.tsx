@@ -38,6 +38,15 @@ export default function Button({
 
   const style = { fontFamily: "var(--font-barlow-condensed)" }
 
+  if (href?.startsWith('#')) {
+    return (
+      <a href={href} className={baseStyles} style={style}>
+        {Icon && <Icon className="w-4 h-4" />}
+        {children}
+      </a>
+    )
+  }
+
   if (href) {
     return (
       <Link to={href} className={baseStyles} style={style}>

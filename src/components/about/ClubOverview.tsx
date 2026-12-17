@@ -9,14 +9,14 @@ const icons = [Users, Heart];
 export default function ClubOverview() {
   const { subtitle, paragraphs, stats } = useSiteContent("about_overview");
   return (
-    <section className="py-16 md:py-24 bg-white">
+    <section id="o-klubu" className="scroll-mt-20 py-16 md:py-20 bg-white">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeader
-          title="O nama"
+          title="O klubu"
           subtitle={subtitle}
         />
 
-        <div className="mt-12 md:mt-16 grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           {/* Text content */}
           <motion.div
             initial={{ opacity: 0, x: -20 }}
@@ -52,7 +52,6 @@ export default function ClubOverview() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: 0.3 + index * 0.1 }}
-                whileHover={{ y: -4 }}
                 className="bg-gray-50 border border-gray-200 rounded-xl p-6 text-center"
               >
                 <Icon

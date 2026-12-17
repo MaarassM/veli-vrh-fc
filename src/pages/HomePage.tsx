@@ -1,6 +1,8 @@
 import HeroSection from "@/components/home/HeroSection";
-import IntroSection from "@/components/home/IntroSection";
 import ClubValues from "@/components/home/ClubValues";
+import ClubOverview from "@/components/about/ClubOverview";
+import HistoryTimeline from "@/components/about/HistoryTimeline";
+import StadiumInfo from "@/components/about/StadiumInfo";
 import SEO from "@/components/seo/SEO";
 import { seoProps } from "@/lib/seo-routes";
 
@@ -9,8 +11,10 @@ export default function HomePage() {
     <>
       <SEO {...seoProps('/')} />
       <HeroSection />
-      <IntroSection />
+      <ClubOverview />
       <ClubValues />
+      <HistoryTimeline />
+      <StadiumInfo />
     </>
   );
 }

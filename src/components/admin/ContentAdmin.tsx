@@ -152,25 +152,14 @@ export default function ContentAdmin() {
     )
   }
 
-  const { home_intro, club_values, about_overview, stadium } = content
+  const { club_values, about_overview, stadium } = content
   const sectionProps = (key: ContentKey) => ({ onSave: () => save(key), saving: saving === key, saved: saved === key })
 
   return (
     <div className="space-y-6">
       {error && <p className="text-sm text-red-500 text-center">{error}</p>}
 
-      <Section title="Početna — uvodni tekst" {...sectionProps('home_intro')}>
-        <textarea
-          id="c-intro"
-          aria-label="Uvodni tekst"
-          rows={4}
-          value={home_intro.text}
-          onChange={e => edit('home_intro', { text: e.target.value })}
-          className={inputClass}
-        />
-      </Section>
-
-      <Section title="Početna — naše vrijednosti" {...sectionProps('club_values')}>
+      <Section title="Naše vrijednosti" {...sectionProps('club_values')}>
         {club_values.items.map((item, i) => (
           <div key={i} className="grid grid-cols-1 sm:grid-cols-[12rem_1fr] gap-3 rounded-xl bg-gray-50 p-3">
             <Field id={`c-val-${i}-title`} label={`Kartica ${i + 1} — naslov`}>
@@ -198,7 +187,7 @@ export default function ContentAdmin() {
         ))}
       </Section>
 
-      <Section title="O nama — uvod" hint={BOLD_HINT} {...sectionProps('about_overview')}>
+      <Section title="O nama" hint={BOLD_HINT} {...sectionProps('about_overview')}>
         <Field id="c-about-sub" label="Podnaslov">
           <input
             id="c-about-sub"
@@ -232,7 +221,7 @@ export default function ContentAdmin() {
         </div>
       </Section>
 
-      <Section title="O nama — igralište" {...sectionProps('stadium')}>
+      <Section title="Igralište" {...sectionProps('stadium')}>
         <div className="space-y-2">
           <p className="block text-sm font-semibold text-gray-700">Kartice (lokacija, dimenzije, kapacitet)</p>
           {stadium.features.map((feature, i) => (

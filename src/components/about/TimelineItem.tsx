@@ -15,45 +15,28 @@ const categoryLabels = {
 }
 
 export default function TimelineItem({ event, index }: TimelineItemProps) {
-  const isEven = index % 2 === 0
-
   return (
     <motion.div
-      initial={{ opacity: 0, x: isEven ? -20 : 20 }}
-      whileInView={{ opacity: 1, x: 0 }}
+      initial={{ opacity: 0, y: 12 }}
+      whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: '-50px' }}
-      transition={{ duration: 0.5, delay: index * 0.1 }}
-      className="relative"
+      transition={{ duration: 0.4, delay: index * 0.05 }}
+      className="relative flex items-start gap-4 md:gap-6"
     >
-      <div className="flex items-center gap-4 md:gap-8">
-        {/* Year badge */}
-        <motion.div
-          whileHover={{ scale: 1.05 }}
-          className="flex-shrink-0 w-20 md:w-24"
-        >
-          <div className="bg-orange-500 text-white font-display font-bold text-lg md:text-xl px-4 py-2 rounded-lg text-center shadow-lg">
-            {event.year}
-          </div>
-        </motion.div>
+      <div className="flex-shrink-0 w-20 md:w-24">
+        <div className="bg-orange-500 text-white font-display font-bold md:text-lg px-3 py-1.5 rounded-lg text-center shadow">
+          {event.year}
+        </div>
+      </div>
 
-        {/* Content card */}
-        <motion.div
-          whileHover={{ y: -4 }}
-          transition={{ type: 'spring', stiffness: 300 }}
-          className="flex-1 bg-white border border-gray-200 rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow"
-        >
-          <div className="flex items-start justify-between gap-4 mb-3">
-            <h3 className="font-display font-semibold text-lg md:text-xl text-gray-900">
-              {event.title}
-            </h3>
-            <Badge variant={event.category === 'achievement' ? 'success' : 'default'}>
-              {categoryLabels[event.category]}
-            </Badge>
-          </div>
-          <p className="text-gray-600 leading-relaxed">
-            {event.description}
-          </p>
-        </motion.div>
+      <div className="flex-1 bg-white border border-gray-200 rounded-xl p-4 md:p-5 shadow-sm">
+        <div className="flex flex-wrap items-start justify-between gap-2 mb-1.5">
+          <h3 className="font-display font-semibold text-lg text-gray-900">{event.title}</h3>
+          <Badge variant={event.category === 'achievement' ? 'success' : 'default'}>
+            {categoryLabels[event.category]}
+          </Badge>
+        </div>
+        <p className="text-gray-600 leading-relaxed">{event.description}</p>
       </div>
     </motion.div>
   )

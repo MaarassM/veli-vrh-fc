@@ -22,6 +22,11 @@
       "permanent": true
     },
     {
+      "source": "/o-klubu",
+      "destination": "/#o-klubu",
+      "permanent": true
+    },
+    {
       "source": "/postani-clan",
       "destination": "/kontakt",
       "permanent": true

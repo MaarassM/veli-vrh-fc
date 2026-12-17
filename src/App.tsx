@@ -6,7 +6,6 @@ import ErrorPage from '@/pages/ErrorPage'
 import PageSpinner from '@/components/ui/PageSpinner'
 
 // Početna i layout idu u glavni paket; ostale stranice se dohvaćaju tek kad se otvore.
-const AboutPage = lazy(() => import('@/pages/AboutPage'))
 const ContactPage = lazy(() => import('@/pages/ContactPage'))
 const NotFoundPage = lazy(() => import('@/pages/NotFoundPage'))
 const MomcadPage = lazy(() => import('@/pages/MomcadPage'))
@@ -25,7 +24,6 @@ const router = createBrowserRouter([
     errorElement: <ErrorPage />,
     children: [
       { index: true, element: <HomePage /> },
-      { path: 'o-klubu', element: page(<AboutPage />) },
       { path: 'kontakt', element: page(<ContactPage />) },
       { path: 'momcad', element: page(<MomcadPage />) },
       { path: 'galerija', element: page(<GalleryPage />) },

@@ -57,7 +57,7 @@ export default function HeroSection() {
           animate={{ opacity: 1 }}
           transition={{ duration: 0.5, delay: 0.35 }}
         >
-          <Button href="/o-klubu" variant="primary" size="md">
+          <Button href="#o-klubu" variant="primary" size="md">
             O klubu
           </Button>
           <Button href="/momcad" variant="outline-white" size="md">

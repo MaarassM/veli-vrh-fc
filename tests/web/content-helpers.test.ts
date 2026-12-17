@@ -21,13 +21,13 @@ describe('splitBold', () => {
 
 describe('resolveContent', () => {
   it('uses a valid remote value', () => {
-    const remote = { text: 'Novi tekst' }
-    expect(resolveContent('home_intro', remote)).toEqual(remote)
+    const remote = { items: [{ title: 'Novo', body: 'Tekst' }] }
+    expect(resolveContent('club_values', remote)).toEqual(remote)
   })
 
   it('falls back on null or non-object', () => {
-    expect(resolveContent('home_intro', null)).toEqual(defaultContent.home_intro)
-    expect(resolveContent('home_intro', 'tekst')).toEqual(defaultContent.home_intro)
+    expect(resolveContent('club_values', null)).toEqual(defaultContent.club_values)
+    expect(resolveContent('club_values', 'tekst')).toEqual(defaultContent.club_values)
   })
 
   it('falls back on a wrong shape', () => {
