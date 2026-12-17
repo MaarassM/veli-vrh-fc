@@ -19,7 +19,6 @@ export function toStaffMember(row: StaffRow): StaffMember {
     firstName: row.first_name,
     lastName: row.last_name,
     role: row.role,
-    image: row.image_url,
     since: row.since,
   }
 }
