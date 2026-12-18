@@ -1,0 +1,170 @@
+[
+  {
+    "created_at": "2026-11-20T14:02:49.657426+00:00",
+    "first_name": "Adrian",
+    "id": "17b5f84f-c7f2-4758-8e71-e029fe969cd4",
+    "last_name": "Žagrić",
+    "number": 11,
+    "position": null
+  },
+  {
+    "created_at": "2026-11-20T14:02:49.657426+00:00",
+    "first_name": "Andi",
+    "id": "d97b6b27-fc7c-4614-af8a-bef5e68caaff",
+    "last_name": "Sinčić",
+    "number": 9,
+    "position": null
+  },
+  {
+    "created_at": "2026-11-20T14:02:49.657426+00:00",
+    "first_name": "Dino",
+    "id": "dcb708dc-fd74-4707-a7b7-1b933263b832",
+    "last_name": "Kovač",
+    "number": 23,
+    "position": null
+  },
+  {
+    "created_at": "2026-11-20T14:02:49.657426+00:00",
+    "first_name": "Emrah",
+    "id": "027a35cf-5e28-4fd6-a6c7-2611a5cdf1d2",
+    "last_name": "Ćosić",
+    "number": 4,
+    "position": null
+  },
+  {
+    "created_at": "2026-11-20T14:02:49.657426+00:00",
+    "first_name": "Enver",
+    "id": "989811f9-7748-4af3-a293-eef8f1f5f9d9",
+    "last_name": "Kunić",
+    "number": 14,
+    "position": null
+  },
+  {
+    "created_at": "2026-11-20T14:02:49.657426+00:00",
+    "first_name": "Filip",
+    "id": "6dfca655-b010-402b-997e-e5fb3819f7ba",
+    "last_name": "Vujica",
+    "number": 1,
+    "position": "Vratar"
+  },
+  {
+    "created_at": "2026-11-20T14:02:49.657426+00:00",
+    "first_name": "Ian",
+    "id": "5bc6d695-2c3d-408d-aeb0-61cccc19cdd2",
+    "last_name": "Halilović",
+    "number": 5,
+    "position": null
+  },
+  {
+    "created_at": "2026-11-20T14:02:49.657426+00:00",
+    "first_name": "Irian",
+    "id": "f8209f16-816b-481e-83c7-46bcb5aec0dc",
+    "last_name": "Beviakva",
+    "number": 21,
+    "position": null
+  },
+  {
+    "created_at": "2026-11-20T14:02:49.657426+00:00",
+    "first_name": "Karlo",
+    "id": "083be0e8-111b-4eb9-a312-371f0d9a001a",
+    "last_name": "Mardešić",
+    "number": 8,
+    "position": null
+  },
+  {
+    "created_at": "2026-11-20T14:02:49.657426+00:00",
+    "first_name": "Lean",
+    "id": "03169659-441b-4b26-989b-ccabe0e4cd0e",
+    "last_name": "Smailbašić",
+    "number": 12,
+    "position": "Vratar"
+  },
+  {
+    "created_at": "2026-11-20T14:02:49.657426+00:00",
+    "first_name": "Leonardo",
+    "id": "300d8c12-dba4-4846-a8e6-94b26795ceeb",
+    "last_name": "Šuran",
+    "number": 6,
+    "position": null
+  },
+  {
+    "created_at": "2026-11-20T14:02:49.657426+00:00",
+    "first_name": "Leonardo",
+    "id": "ab3b63c6-383d-4e25-bcc1-46695e331e03",
+    "last_name": "Mario Kodnik",
+    "number": 18,
+    "position": null
+  },
+  {
+    "created_at": "2026-11-20T14:02:49.657426+00:00",
+    "first_name": "Manuel",
+    "id": "36a5f0d4-afe7-4bc9-8ad2-908ddf9d2442",
+    "last_name": "Brgić",
+    "number": null,
+    "position": null
+  },
+  {
+    "created_at": "2026-11-20T14:02:49.657426+00:00",
+    "first_name": "Martin",
+    "id": "61f232dc-8ca4-4340-9ede-4fcf5ef6853b",
+    "last_name": "Vincent Marić",
+    "number": 27,
+    "position": null
+  },
+  {
+    "created_at": "2026-11-20T14:02:49.657426+00:00",
+    "first_name": "Mateo",
+    "id": "a237c760-0b44-4a94-a283-c48bb28e9623",
+    "last_name": "Lovrić",
+    "number": 20,
+    "position": null
+  },
+  {
+    "created_at": "2026-11-20T14:02:49.657426+00:00",
+    "first_name": "Matteo",
+    "id": "d177da0f-9257-4042-8451-8fe47ca064a3",
+    "last_name": "Hrelja",
+    "number": 3,
+    "position": null
+  },
+  {
+    "created_at": "2026-11-20T14:02:49.657426+00:00",
+    "first_name": "Mauro",
+    "id": "3424b3b4-e530-4dbc-b5c4-8399ad5646d1",
+    "last_name": "Grahovac",
+    "number": 19,
+    "position": null
+  },
+  {
+    "created_at": "2026-11-20T14:02:49.657426+00:00",
+    "first_name": "Mihael",
+    "id": "6d2c639b-40de-4b6d-985d-9908dbc05626",
+    "last_name": "Maras",
+    "number": 10,
+    "position": null
+  },
+  {
+    "created_at": "2026-11-20T14:02:49.657426+00:00",
+    "first_name": "Noa",
+    "id": "b25d2392-896d-46a5-bf94-7c992f2af594",
+    "last_name": "Paris",
+    "number": 7,
+    "position": null
+  },
+  {
+    "created_at": "2026-11-20T14:02:49.657426+00:00",
+    "first_name": "Paolo",
+    "id": "972ec160-6285-476e-a7d1-3c990fab88f5",
+    "last_name": "Belas",
+    "number": 17,
+    "position": null
+  },
+  {
+    "created_at": "2026-11-20T14:02:49.657426+00:00",
+    "first_name": "Samuel",
+    "id": "957587fe-9b71-4a2c-b202-91805b159feb",
+    "last_name": "Moscarda",
+    "number": 13,
+    "position": "Vratar"
+  }
+]

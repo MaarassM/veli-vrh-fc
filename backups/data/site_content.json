@@ -1,0 +1,83 @@
+[
+  {
+    "key": "about_overview",
+    "updated_at": "2026-10-01T09:21:33.529529+00:00",
+    "value": {
+      "paragraphs": [
+        "**NK Veli Vrh** osnovan je 21. ožujka 1975. u istoimenom pulskom naselju. Do tada na Velom Vrhu nije bilo pravog sportskog terena — igralo se na improviziranom igralištu na Monte Lešu i betonskoj ploči u Valamarinu, a klub je svoje igralište podigao na mjestu bivšeg kamenoloma.",
+        "Prvu utakmicu odigrali smo 14. rujna 1975. i pobijedili NK Šišan 1:0. Kroz pola stoljeća prošli smo put od međuopćinske lige do saveznog ranga, a najveći uspjeh ostvarili smo sezone 2022./23. trećim mjestom u 4. NL NS Rijeka.",
+        "Danas se natječemo u **Elitnoj ligi NSŽI**, najvišem rangu županijskog nogometa, s momčadima u svim uzrastima — od škole nogometa do veterana. Igralište Tivoli u obnovi je vrijednoj 830.000 eura."
+      ],
+      "stats": [
+        {
+          "description": "Aktivnih članova kluba",
+          "label": "Članova",
+          "value": "150+"
+        },
+        {
+          "description": "Od 1975. do danas",
+          "label": "Godina",
+          "value": "50+"
+        }
+      ],
+      "subtitle": "Nogometni klub s dugom tradicijom i velikom strašću"
+    }
+  },
+  {
+    "key": "club_values",
+    "updated_at": "2026-10-01T09:21:33.529529+00:00",
+    "value": {
+      "items": [
+        {
+          "body": "Klub ukorijenjen u pulskoj četvrti Veli Vrh, čuvar lokalne nogometne kulture kroz desetljeća.",
+          "title": "Tradicija"
+        },
+        {
+          "body": "Više od kluba — mjesto gdje se susreću generacije, obitelji i susjedi oko zajedničke strasti.",
+          "title": "Zajednica"
+        },
+        {
+          "body": "Ulaganje u razvoj mladih igrača, jer budućnost kluba počinje na omladinskim treninzima.",
+          "title": "Mladi naraštaji"
+        }
+      ]
+    }
+  },
+  {
+    "key": "home_intro",
+    "updated_at": "2026-10-01T09:21:33.529529+00:00",
+    "value": {
+      "text": "NK Veli Vrh je nogometni klub iz istoimenog pulskog naselja, osnovan s ciljem okupljanja lokalne zajednice kroz ljubav prema najljepšoj igri. Kroz desetljeća postojanja, klub je izrastao u simbol upornosti, zajedništva i istarske nogometne tradicije."
+    }
+  },
+  {
+    "key": "stadium",
+    "updated_at": "2026-10-01T09:21:33.529529+00:00",
+    "value": {
+      "facilities": [
+        "Glavni teren — u obnovi, nova umjetna trava i navodnjavanje",
+        "Nove tribine pristupačne osobama s invaliditetom",
+        "Dva pomoćna terena 40×20 m s umjetnom travom",
+        "Svlačionice za domaće i gostujuće ekipe",
+        "Prostor za suce i delegata"
+      ],
+      "features": [
+        {
+          "description": "Veli Vrh, Pula — na mjestu bivšeg kamenoloma",
+          "label": "Lokacija",
+          "value": "Stadion Tivoli"
+        },
+        {
+          "description": "Glavni teren",
+          "label": "Dimenzije",
+          "value": "100m × 64m"
+        },
+        {
+          "description": "Sjedeća mjesta",
+          "label": "Kapacitet",
+          "value": "200 gledatelja"
+        }
+      ]
+    }
+  }
+]

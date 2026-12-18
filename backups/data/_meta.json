@@ -1,15 +1,10 @@
 {
-  "createdAt": "2026-12-17T08:04:01.531Z",
+  "createdAt": "2026-12-18T07:44:46.944Z",
   "counts": {
-    "competitions": 16,
-    "standings": 194,
-    "players": 295,
-    "matches": 1598,
-    "scorers": 65,
-    "match_details": 111,
-    "match_lineups": 3285,
-    "match_events": 858,
-    "sponsors": 3,
+    "team_players": 21,
+    "staff": 5,
+    "timeline_events": 12,
+    "site_content": 4,
     "albums": 5,
     "gallery_items": 44
   }

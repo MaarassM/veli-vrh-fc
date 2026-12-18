@@ -1,0 +1,110 @@
+[
+  {
+    "category": "achievement",
+    "created_at": "2026-10-01T09:21:33.529529+00:00",
+    "description": "Sezonama 2002./03. i 2003./04. klub iz najnižeg ranga prolazi do 1. županijske lige — cilj je bio ući u rang koji omogućuje natjecanje mlađih kategorija. U godinama koje slijede juniori su dvije sezone bili najbolji u Istri, a pioniri u samom vrhu.",
+    "id": "eb0a5a7a-9b2a-405e-ac9b-633a7006d8a3",
+    "sort_order": 7,
+    "title": "Dva ranga u dvije sezone",
+    "year": 2004
+  },
+  {
+    "category": "achievement",
+    "created_at": "2026-10-01T09:21:33.529529+00:00",
+    "description": "Sezone 2021./22. Veli Vrh prvi put u povijesti igra 4. NL NS Rijeka i osvaja 5. mjesto — iskorak iz županijskog u savezni rang natjecanja.",
+    "id": "7adf65f0-34e1-410f-ad1a-4ca1b47b2c46",
+    "sort_order": 9,
+    "title": "Prvi put u saveznom rangu",
+    "year": 2022
+  },
+  {
+    "category": "achievement",
+    "created_at": "2026-10-01T09:21:33.529529+00:00",
+    "description": "U sezoni 2009./10. seniori zauzimaju 3. mjesto u 1. Županijskoj nogometnoj ligi Istarskoj — 45 bodova iz 26 utakmica uz gol-razliku 50:38.",
+    "id": "914f1f5b-3432-485d-bf83-916cc7f3852d",
+    "sort_order": 8,
+    "title": "Bronca u 1. ŽNL",
+    "year": 2010
+  },
+  {
+    "category": "achievement",
+    "created_at": "2026-10-01T09:21:33.529529+00:00",
+    "description": "U sezoni 2022./23. klub završava na 3. mjestu 4. NL NS Rijeka s 55 bodova (17-4-5) i gol-razlikom 57:31 — najveći sportski uspjeh u povijesti kluba. Zbog nedostatnog omladinskog pogona klub nije mogao iskoristiti pravo na viši rang te se vraća u županijsko natjecanje.",
+    "id": "ddb8cb36-c776-4d2f-9666-acdd86edbce0",
+    "sort_order": 10,
+    "title": "Najbolji plasman u povijesti",
+    "year": 2023
+  },
+  {
+    "category": "founding",
+    "created_at": "2026-10-01T09:21:33.529529+00:00",
+    "description": "Na inicijativu mjesne zajednice, SUBNOR-a i omladinske organizacije kreću pripreme za osnivanje kluba. Rješenjem općine Pula od 3. srpnja 1972. za igralište je određeno područje bivšeg kamenoloma i odlagališta otpada u centru naselja — mjesto današnjeg Tivolija, koje se zatim dvije godine uređivalo.",
+    "id": "f6da02a5-4058-4a70-aa1c-50e0a182692b",
+    "sort_order": 1,
+    "title": "Inicijativa i zemljište",
+    "year": 1972
+  },
+  {
+    "category": "founding",
+    "created_at": "2026-10-01T09:21:33.529529+00:00",
+    "description": "Na osnivačkoj skupštini 21. ožujka 1975. osnovan je NK Veli Vrh. Prvi predsjednik bio je Anton Bjažić, a prvi trener Bruno Krstulović. U prvoj upravi bili su Elvino Šuran, Giorgo Bucci, Mario Žufić, Vladimir Šešelja, Veljko Zgrablić, Denis Runko, Bruno Bucci, Željko Benčić i Bruno Lali.",
+    "id": "4ccd9d83-8492-4ad2-aeb7-9243c8cbae92",
+    "sort_order": 2,
+    "title": "Osnivanje kluba",
+    "year": 1975
+  },
+  {
+    "category": "infrastructure",
+    "created_at": "2026-10-01T09:21:33.529529+00:00",
+    "description": "U lipnju 2026. kreće potpuna rekonstrukcija igrališta vrijedna 830.000 eura — nova umjetna trava, sustav navodnjavanja, nove tribine pristupačne osobama s invaliditetom, ograda i klupe. U rujnu iste godine naselje dobiva Ulicu Veljka Zgrablića, nazvanu po osnivaču kluba koji je Velom Vrhu bio igrač, trener, predsjednik i član uprave.",
+    "id": "53714a22-6de7-4d23-9961-4fc997cdd5b5",
+    "sort_order": 12,
+    "title": "Obnova Tivolija",
+    "year": 2026
+  },
+  {
+    "category": "milestone",
+    "created_at": "2026-10-01T09:21:33.529529+00:00",
+    "description": "Formirani su juniori i pioniri, iako u tom rangu nisu bili obavezni. Kako se još nisu mogli natjecati, mlade igrače klub je ustupao NK Štinjanu, a kasnije NK Valbandonu.",
+    "id": "046eac9b-3d2a-41a6-9f20-ce208b110e93",
+    "sort_order": 4,
+    "title": "Prvi mlađi uzrasti",
+    "year": 1978
+  },
+  {
+    "category": "milestone",
+    "created_at": "2026-10-01T09:21:33.529529+00:00",
+    "description": "Klub obilježava 50 godina postojanja. Vodstvo preuzima predsjednik Ilija Lovrić, a seniorsku momčad trener Dalibor Božac — nekadašnji igrač Istre, Hajduka, Pomorca i Slaven Belupa te hrvatski U-21 reprezentativac. Županijska liga mijenja ime u Elitnu ligu NSŽI.",
+    "id": "c0630313-3e77-412e-8352-4c43da67b0ea",
+    "sort_order": 11,
+    "title": "Pola stoljeća kluba",
+    "year": 2025
+  },
+  {
+    "category": "milestone",
+    "created_at": "2026-10-01T09:21:33.529529+00:00",
+    "description": "Klub ulazi u Međuopćinsku ligu Pula–Rovinj, a 14. rujna 1975. igra prvu prvenstvenu utakmicu — protiv NK Šišan, na posuđenom igralištu Fortin u Štinjanu jer Tivoli još nije bio gotov. Pobjeda 1:0 golom Rade Mandića.",
+    "id": "c2baef4c-a433-4f1a-b26b-abcd7283a29e",
+    "sort_order": 3,
+    "title": "Prva utakmica: 1:0",
+    "year": 1975
+  },
+  {
+    "category": "milestone",
+    "created_at": "2026-10-01T09:21:33.529529+00:00",
+    "description": "Najteže razdoblje u povijesti kluba — kronična besparica i teškoće oko okupljanja dovoljnog broja igrača. Unatoč svemu, rad kluba nije prestao ni jedne sezone.",
+    "id": "24c5c03a-41d1-4fb1-99b8-ded66452c9a3",
+    "sort_order": 5,
+    "title": "Kroz Domovinski rat",
+    "year": 1991
+  },
+  {
+    "category": "milestone",
+    "created_at": "2026-10-01T09:21:33.529529+00:00",
+    "description": "Rad s najmlađima podignut je na zavidnu razinu i pokrenuta je škola nogometa. U isto vrijeme rađa se tradicionalni lipanjski turnir za U-9 i U-11, nasljednik nekadašnjeg seniorskog turnira za Dan borca. Do 2015. prerastao je u međunarodni turnir s tridesetak ekipa i preko 400 djece.",
+    "id": "8ba0ecbe-cbaf-4ac3-bdd8-f0fcdc5035b5",
+    "sort_order": 6,
+    "title": "Škola nogometa i turnir",
+    "year": 1996
+  }
+]

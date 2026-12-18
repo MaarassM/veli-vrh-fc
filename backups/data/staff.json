@@ -1,0 +1,52 @@
+[
+  {
+    "created_at": "2026-10-01T09:21:33.529529+00:00",
+    "first_name": "Alen",
+    "id": "d70d02b0-3716-4043-bacc-11f2f7a026a4",
+    "image_url": "/images/alen-zagric.png",
+    "last_name": "Žagrić",
+    "role": "Uprava kluba",
+    "since": "2020",
+    "sort_order": 3
+  },
+  {
+    "created_at": "2026-10-01T09:21:33.529529+00:00",
+    "first_name": "Bruno",
+    "id": "46501d0d-212c-41b5-a5e6-71dfe70da241",
+    "image_url": "/images/bruno-bucci.png",
+    "last_name": "Bucci",
+    "role": "Uprava kluba",
+    "since": "2019",
+    "sort_order": 5
+  },
+  {
+    "created_at": "2026-10-01T09:21:33.529529+00:00",
+    "first_name": "Dalibor",
+    "id": "12904680-ffc6-4705-851a-f3c0972c6c9a",
+    "image_url": "/images/dalibor-bozac.png",
+    "last_name": "Božac",
+    "role": "Glavni trener",
+    "since": "2025",
+    "sort_order": 2
+  },
+  {
+    "created_at": "2026-10-01T09:21:33.529529+00:00",
+    "first_name": "Ilija",
+    "id": "23d6b144-1fee-4939-aaaa-c0069ed3dc19",
+    "image_url": "/images/ilija-lovric.png",
+    "last_name": "Lovrić",
+    "role": "Predsjednik",
+    "since": "2021",
+    "sort_order": 1
+  },
+  {
+    "created_at": "2026-10-01T09:21:33.529529+00:00",
+    "first_name": "Marino",
+    "id": "03b03a4d-7023-44cd-92f3-99cda462e698",
+    "image_url": "/images/marino-brgic.png",
+    "last_name": "Brgić",
+    "role": "Uprava kluba",
+    "since": "2023",
+    "sort_order": 4
+  }
+]
